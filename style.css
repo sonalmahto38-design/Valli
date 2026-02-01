@@ -1,0 +1,80 @@
+body {
+    background-color: #fce4ec;
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    overflow: hidden; /* Keeps scrollbars away */
+}
+
+.container {
+    text-align: center;
+    position: relative;
+    z-index: 10;
+}
+
+img {
+    width: 200px;
+    height: auto;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+h1 {
+    color: #d81b60;
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px; /* Keeps buttons apart initially */
+    width: 100%;
+}
+
+button {
+    padding: 15px 30px;
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    font-weight: bold;
+    white-space: nowrap; /* Keeps text on one line */
+}
+
+#yes-btn {
+    background-color: #ff4081;
+    color: white;
+    transition: transform 0.2s;
+}
+
+#yes-btn:hover {
+    background-color: #f50057;
+    transform: scale(1.1);
+}
+
+#no-btn {
+    background-color: #e0e0e0;
+    color: #333;
+    /* IMPORTANT: No 'position: absolute' here! */
+    transition: all 0.3s ease; /* Smooth gliding animation */
+}
+
+/* Floating Hearts */
+.heart {
+    position: absolute;
+    color: #ff4081;
+    opacity: 0.8;
+    bottom: -50px;
+    animation: floatUp 4s linear forwards;
+    font-size: 20px;
+    z-index: -1;
+}
+
+@keyframes floatUp {
+    0% { transform: translateY(0) scale(1); opacity: 0.8; }
+    100% { transform: translateY(-110vh) scale(1.5); opacity: 0; }
+}
